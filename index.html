@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Henry Maina's full-stack development portfolio. React, JavaScript and Python projects.">
+  <title>Henry Maina — Full-Stack Developer</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="#top"><span class="mark">H<span>.</span></span> Henry Maina</a>
+      <div class="nav-links"><a href="#work">Work</a><a href="#about">About</a><a class="nav-contact" href="#contact">Get in touch <span>↗</span></a></div>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="kicker"><span class="line"></span> Developer portfolio</p>
+        <h1>Building useful<br>web experiences<span class="accent">.</span></h1>
+        <p class="intro">I’m Henry Maina, a full-stack developer working with React, JavaScript and Python. I build responsive interfaces and practical applications with clear documentation.</p>
+        <div class="actions"><a class="primary" href="#work">Explore my work <span>↘</span></a><a class="secondary" href="#contact">Contact me <span>↗</span></a></div>
+      </div>
+      <div class="code-art" aria-label="Illustration of a developer workspace">
+        <div class="editor-top"><span class="dots"><i></i><i></i><i></i></span><span>developer.js</span><span>⌘</span></div>
+        <div class="code-body" aria-hidden="true">
+          <div><b>01</b><em>const</em> developer = {</div>
+          <div><b>02</b>&nbsp; name: <strong>'Henry Maina'</strong>,</div>
+          <div><b>03</b>&nbsp; focus: <strong>'Full-stack'</strong>,</div>
+          <div><b>04</b>&nbsp; stack: [</div>
+          <div><b>05</b>&nbsp;&nbsp; <strong>'React'</strong>, <strong>'Python'</strong>,</div>
+          <div><b>06</b>&nbsp;&nbsp; <strong>'JavaScript'</strong></div>
+          <div><b>07</b>&nbsp; ]</div>
+          <div><b>08</b>};</div>
+        </div>
+        <div class="editor-bottom"><span>● &nbsp; Portfolio</span><span>JavaScript</span></div>
+      </div>
+    </section>
+    <section id="work" class="section wrap">
+      <div class="section-heading"><div><p class="kicker"><span class="line"></span> Selected work</p><h2>Project showcase</h2></div><p class="section-note">Two local full-stack demonstrations</p></div>
+      <div class="project-grid">
+        <article class="project">
+          <div class="preview task-preview" aria-hidden="true">
+            <div class="mini-window"><div class="mini-top"><i></i><i></i><i></i></div><div class="mini-content"><span class="mini-label">TASK WORKSPACE</span><h3>Task Board</h3><div class="progress"><span></span></div><div class="mini-columns"><div><small>Todo</small><p>Plan release</p></div><div><small>Doing</small><p>Build forms</p></div><div><small>Done</small><p>Draft layout</p></div></div></div></div>
+          </div>
+          <div class="project-copy"><div class="project-number">01 / APPLICATION</div><h3>Task Board</h3><p>A task management demo with editable statuses, completion progress and persistent local storage.</p><div class="tags"><span>JavaScript</span><span>Node.js</span><span>HTML / CSS</span></div><button class="detail" data-project="tasks">View project details <span>↗</span></button></div>
+        </article>
+        <article class="project">
+          <div class="preview expense-preview" aria-hidden="true">
+            <div class="mini-window"><div class="mini-top"><i></i><i></i><i></i></div><div class="mini-content"><span class="mini-label">EXPENSE WORKSPACE</span><h3>Expense Ledger</h3><div class="total-card"><small>Example total</small><b>$84.50</b></div><div class="ledger-row">Transport <b>$12.50</b></div><div class="ledger-row">Bills <b>$72.00</b></div></div></div>
+          </div>
+          <div class="project-copy"><div class="project-number">02 / APPLICATION</div><h3>Expense Ledger</h3><p>A personal expense tracker that records categorized spending and calculates totals from saved entries.</p><div class="tags"><span>JavaScript</span><span>Node.js</span><span>REST API</span></div><button class="detail" data-project="expenses">View project details <span>↗</span></button></div>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="section wrap about">
+      <div><p class="kicker"><span class="line"></span> About me</p><h2>My toolkit</h2><p>I’m a university student and developer interested in building web applications, APIs and tools that solve everyday problems.</p></div>
+      <div class="toolkit"><div><span>Frontend</span><p>React · JavaScript · CSS · Tailwind CSS</p></div><div><span>Programming</span><p>Python · C++ · JavaScript</p></div><div><span>Project work</span><p>HTTP APIs · Node.js · Documentation</p></div></div>
+    </section>
+    <section id="contact" class="contact"><div class="wrap contact-inner"><div><p class="kicker"><span class="line"></span> Contact</p><h2>Have a project in mind?</h2><p>Get in touch about frontend development, Python scripts or full-stack applications.</p></div><a class="primary" href="https://www.upwork.com/freelancers/~01021856ea379c4d7c" target="_blank" rel="noopener noreferrer">Contact on Upwork <span>↗</span></a></div></section>
+  </main>
+  <footer class="wrap footer"><span>© Henry Maina</span><a href="#top">Back to top ↑</a></footer>
+  <dialog id="project-dialog"><div class="dialog-body"><button id="close-dialog" aria-label="Close project details">×</button><p class="kicker">Project details</p><h2 id="dialog-title"></h2><p id="dialog-description"></p><h3>Run locally</h3><p>From the portfolio project root, run the command below with Node.js 22 or newer.</p><pre id="dialog-command"></pre><p id="dialog-url"></p><p>Source and API documentation are included in the root README.md.</p></div></dialog>
+  <script src="portfolio.js"></script>
+</body>
+</html>
